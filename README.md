@@ -1,5 +1,3 @@
-# Proyeto-conjunto
-Lucía, Erena y Ainara 
 <!DOCTYPE html>
 <html lang="es">
     <head>
